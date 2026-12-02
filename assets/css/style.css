@@ -4319,3 +4319,175 @@ font {
     gap: 10px;
   }
 }
+
+/* mandir samiti (about page) */
+.samiti-wrap {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.samiti-wrap h3 {
+  font-size: 30px;
+  margin: 6px 0 14px;
+  color: var(--maroon);
+}
+
+.samiti-wrap .only-hi p {
+  font-family: var(--ff-deva);
+  font-size: 18px;
+  line-height: 1.9;
+}
+
+.samiti-quote {
+  background: var(--maroon);
+  color: #F6E9D6;
+  border-radius: var(--radius);
+  padding: 42px 38px;
+  position: relative;
+  box-shadow: var(--shadow);
+}
+
+.samiti-quote::before {
+  content: "";
+  position: absolute;
+  inset: 12px;
+  border: 1px solid rgba(232, 201, 135, .35);
+  border-radius: 14px;
+  pointer-events: none;
+}
+
+.samiti-quote .sq-label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: var(--gold-2);
+  margin-bottom: 16px;
+}
+
+.samiti-quote p {
+  font-family: var(--ff-display);
+  font-size: 23px;
+  line-height: 1.5;
+  font-style: italic;
+  margin: 0 0 18px;
+}
+
+.samiti-quote p.only-hi {
+  font-family: var(--ff-deva);
+  font-style: normal;
+  font-size: 19px;
+  line-height: 1.85;
+}
+
+.samiti-quote .sq-by {
+  color: var(--gold-2);
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.sq-mantra {
+  margin-top: 26px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(232, 201, 135, .3);
+  text-align: center;
+}
+
+.sq-mantra .sq-small {
+  font-size: 13px;
+  opacity: .8;
+  margin-bottom: 6px;
+}
+
+.sq-mantra .sq-deva {
+  font-family: var(--ff-deva);
+  font-size: 22px;
+  color: #fff;
+  font-weight: 400;
+}
+
+.samiti-team {
+  margin-top: 64px;
+}
+
+.samiti-team > h3 {
+  text-align: center;
+  font-size: 32px;
+  color: var(--maroon);
+  margin: 0 0 26px;
+}
+
+.member {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 28px 28px 26px;
+  border-top: 4px solid var(--saffron);
+}
+
+.member .role {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--saffron);
+  margin-bottom: 10px;
+}
+
+.member h4 {
+  font-family: var(--ff-display);
+  font-size: 25px;
+  color: var(--maroon);
+  margin: 0 0 8px;
+}
+
+.member h4.only-hi,
+.member p.only-hi {
+  font-family: var(--ff-deva);
+}
+
+.member p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.member.patron {
+  max-width: 860px;
+  margin: 0 auto 24px;
+  text-align: center;
+  border-top-color: var(--gold);
+}
+
+.member.patron p {
+  font-size: 17px;
+  color: var(--ink);
+}
+
+@media (max-width: 991px) {
+  .samiti-wrap {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}
+
+@media (max-width: 575px) {
+  .samiti-quote {
+    padding: 34px 26px;
+  }
+
+  .samiti-quote p {
+    font-size: 20px;
+  }
+
+  .samiti-team {
+    margin-top: 48px;
+  }
+
+  .member.patron p {
+    font-size: 15.5px;
+  }
+}
