@@ -7,7 +7,7 @@
   <meta name="description" content="Photos and videos of Shri Parshurameshwar Pura Mahadev Mandir, Baghpat: the Shivling, Nandi, Parshuram murti, temple shikhara, night views and live darshan.">
   <meta name="theme-color" content="#5B0F12">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <link rel="canonical" href="https://puramahadev.com/gallery.html">
+  <link rel="canonical" href="https://www.puramahadev.com/gallery.html">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Pura Mahadev Mandir Photos &amp; Videos | Temple Gallery">
   <meta property="og:description" content="Photos and videos of Shri Parshurameshwar Pura Mahadev Mandir, Baghpat: the Shivling, Nandi, Parshuram murti, temple shikhara, night views and live darshan.">
@@ -19,6 +19,8 @@
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700;800&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css?v=20261201">
   <script>
+    // keep one clean home URL: /index.html -> /
+    if (/\/index\.html$/.test(location.pathname)) location.replace('/' + location.search + location.hash);
     try {
       if (localStorage.getItem('pm-lang') === 'hi') document.documentElement.classList.add('lang-hi');
     } catch (e) {}
@@ -52,7 +54,7 @@
   <!-- header -->
   <header class="site-header is-transparent">
     <div class="container bar">
-      <a href="index.html" class="brand" aria-label="Pura Mahadev Mandir home">
+      <a href="/" class="brand" aria-label="Pura Mahadev Mandir home">
         <span class="brand-mark">
           <svg viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
             <path d="M32 6v52" />
@@ -71,7 +73,7 @@
         </span>
       </a>
       <nav class="nav" aria-label="Main">
-        <a href="index.html">Home</a>
+        <a href="/">Home</a>
         <a href="about.html">History &amp; Legend</a>
         <a href="darshan.html">Darshan &amp; Timings</a>
         <a href="festivals.html">Festivals</a>
@@ -98,7 +100,7 @@
   <!-- mobile menu -->
   <div class="drawer" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Menu">
     <div class="drawer-top">
-      <a href="index.html" class="brand">
+      <a href="/" class="brand">
         <span class="brand-mark">
           <svg viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
             <path d="M32 6v52" />
@@ -123,7 +125,7 @@
       </button>
     </div>
     <nav class="drawer-links" aria-label="Mobile">
-      <a href="index.html">Home</a>
+      <a href="/">Home</a>
       <a href="about.html">History &amp; Legend</a>
       <a href="darshan.html">Darshan &amp; Timings</a>
       <a href="festivals.html">Festivals</a>
@@ -149,7 +151,7 @@
       <h1>Photo &amp; Video Gallery</h1>
       <div class="deva-sub">Glimpses of Pura Mahadev</div>
       <div class="crumbs">
-        <a href="index.html">Home</a>
+        <a href="/">Home</a>
         <span>/</span>Gallery
       </div>
     </div>
@@ -402,7 +404,7 @@
     <div class="container">
       <div class="footer-grid">
         <div class="footer-about">
-          <a href="index.html" class="brand">
+          <a href="/" class="brand">
             <span class="brand-mark">
               <svg viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M32 6v52" />
@@ -451,7 +453,7 @@
           <h4>Explore</h4>
           <ul>
             <li>
-              <a href="index.html">Home</a>
+              <a href="/">Home</a>
             </li>
             <li>
               <a href="about.html">History &amp; Legend</a>
