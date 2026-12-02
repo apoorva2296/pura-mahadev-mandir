@@ -4491,3 +4491,34 @@ font {
     font-size: 15.5px;
   }
 }
+
+/* samiti line on home */
+.samiti-note {
+  margin: 0 0 26px;
+  padding: 14px 18px;
+  border-left: 3px solid var(--saffron);
+  background: rgba(226, 97, 27, .07);
+  border-radius: 0 12px 12px 0;
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--ink);
+}
+
+.samiti-note.only-hi {
+  font-family: var(--ff-deva);
+  font-size: 16.5px;
+}
+
+.samiti-note a {
+  color: var(--saffron);
+  font-weight: 700;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.samiti-note a svg {
+  width: 15px;
+  height: 15px;
+}
